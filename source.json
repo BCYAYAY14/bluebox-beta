@@ -15,6 +15,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "4",
+          "date": "2026-12-15T10:59:33Z",
+          "localizedDescription": "Bluebox Beta 1.3.2 (4): Phases 1 & 2 — Visual Release Calendar + .ics export, Surprise Me random picker, Letterboxd CSV/ZIP & Diary RSS, Poster Rating Badges / RPDB, 4-stage Recommendation Engine with on-device weight learner, Custom Home Layout, MDBList & Trakt Custom Lists, Encrypted Backup & Restore Snapshots, Stremio Account Import, and Built-in Add-on Directory.",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.2/Bluebox-Beta-1.3.2.ipa",
+          "size": 43382414,
+          "sha256": "6d0023b9f4e8d30a1de7c302ba843aacc3de841fdff85ebe205a3700fe61ae97",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "3",
           "date": "2026-12-13T02:09:43Z",
@@ -43,11 +53,11 @@
           "NSSpeechRecognitionUsageDescription": "Bluebox listens to the film's soundtrack on this device to line subtitles up with the speech (Sync to the Audio)."
         }
       },
-      "version": "1.3.1",
-      "versionDate": "2026-12-13T02:09:43Z",
-      "versionDescription": "Bluebox Beta 1.3.1 (3): Live TV & Sports add-on support, 16:9 Live cards, custom HTTP headers (proxyHeaders), and Live player bar with in-player feed switching.",
-      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.1/Bluebox-Beta-1.3.1.ipa",
-      "size": 41968647
+      "version": "1.3.2",
+      "versionDate": "2026-12-15T10:59:33Z",
+      "versionDescription": "Bluebox Beta 1.3.2 (4): Phases 1 & 2 — Visual Release Calendar + .ics export, Surprise Me random picker, Letterboxd CSV/ZIP & Diary RSS, Poster Rating Badges / RPDB, 4-stage Recommendation Engine with on-device weight learner, Custom Home Layout, MDBList & Trakt Custom Lists, Encrypted Backup & Restore Snapshots, Stremio Account Import, and Built-in Add-on Directory.",
+      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.2/Bluebox-Beta-1.3.2.ipa",
+      "size": 43382414
     }
   ],
   "news": []

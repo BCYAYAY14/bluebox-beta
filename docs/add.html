@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Add Bluebox Beta</title>
+<title>Add Bluebox</title>
 <!-- GitHub strips altstore:// links from READMEs, so the README's buttons come here.
      add.html?to=altstore (or sidestore, feather) opens that app with Bluebox's source. -->
 <style>
@@ -15,9 +15,9 @@
   code { display:block; margin-top:18px; padding:12px; border-radius:10px; background:#111; color:#cfcfcf; font-size:12px; word-break:break-all; }
 </style></head>
 <body><main>
-  <img src="https://raw.githubusercontent.com/BCYAYAY14/bluebox-beta/main/icon.png" alt="">
-  <h1>Add Bluebox Beta</h1>
-  <p>Pick the app you sideload with. It opens with Bluebox Beta's source, ready to add alongside Bluebox.</p>
+  <img src="https://raw.githubusercontent.com/BCYAYAY14/bluebox/main/icon.png" alt="">
+  <h1>Add Bluebox</h1>
+  <p>Pick the app you sideload with. It opens with Bluebox's source, ready to add.</p>
   <a class="b w" id="altstore">Open in AltStore</a>
   <a class="b g" id="sidestore">Open in SideStore</a>
   <a class="b g" id="feather">Open in Feather</a>
@@ -25,7 +25,7 @@
   <code id="url"></code>
 </main>
 <script>
-  const SOURCE = 'https://raw.githubusercontent.com/BCYAYAY14/bluebox-beta/main/source.json';
+  const SOURCE = 'https://raw.githubusercontent.com/BCYAYAY14/bluebox/main/source.json';
   const links = {
     altstore: 'altstore://source?url=' + encodeURIComponent(SOURCE),
     sidestore: 'sidestore://source?url=' + encodeURIComponent(SOURCE),
