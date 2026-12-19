@@ -15,6 +15,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.3.4",
+          "buildVersion": "6",
+          "date": "2026-12-19T12:32:30Z",
+          "localizedDescription": "Bluebox Beta 1.3.4 (6) includes a compact Live TV guide and guided provider setup, grouped Settings, a revised Downloads queue, fixes for the Stremio directory and imports, and updates to backups, discovery and playback. Includes iPhone, iPad and Apple TV builds. Please test profile changes, importing and Picture in Picture colour.",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.4/Bluebox-Beta-1.3.4.ipa",
+          "size": 44041895,
+          "sha256": "3971b09a35a6cafd46c9b07a8439cc3f1784aa4050c09aeed6ecf33b8e4a8b4e",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.3.3",
           "buildVersion": "5",
           "date": "2026-12-16T10:19:43Z",
@@ -63,11 +73,11 @@
           "NSSpeechRecognitionUsageDescription": "Bluebox listens to the film's soundtrack on this device to line subtitles up with the speech (Sync to the Audio)."
         }
       },
-      "version": "1.3.3",
-      "versionDate": "2026-12-16T10:19:43Z",
-      "versionDescription": "Bluebox Beta 1.3.3 (5): All features combined — Live TV & Sports add-ons + Nuvio plugins + Release Calendar (.ics), Random Picker, Letterboxd CSV/RSS, Poster Rating Badges/RPDB, 4-stage Recommendation Engine with on-device weight learner, Custom Home Layout, MDBList & Trakt Custom Lists, Encrypted Backup Snapshots, Stremio Account Import, and Built-in Add-on Directory. Includes iOS and Apple TV (tvOS) IPAs.",
-      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.3/Bluebox-Beta-1.3.3.ipa",
-      "size": 43704875
+      "version": "1.3.4",
+      "versionDate": "2026-12-19T12:32:30Z",
+      "versionDescription": "Bluebox Beta 1.3.4 (6) includes a compact Live TV guide and guided provider setup, grouped Settings, a revised Downloads queue, fixes for the Stremio directory and imports, and updates to backups, discovery and playback. Includes iPhone, iPad and Apple TV builds. Please test profile changes, importing and Picture in Picture colour.",
+      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.4/Bluebox-Beta-1.3.4.ipa",
+      "size": 44041895
     }
   ],
   "news": []
