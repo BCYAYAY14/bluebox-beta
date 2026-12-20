@@ -15,6 +15,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "8",
+          "date": "2026-12-20T11:10:14Z",
+          "localizedDescription": "Large IPTV playlists load as you scroll. Live opens channels before the guide finishes loading. If you last used Live, Bluebox starts on Home. The saved IPTV-org global index is turned off once. Re-enable it in Settings → Sources.",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.1/Bluebox-Beta-1.4.1.ipa",
+          "size": 45931155,
+          "sha256": "1bd4bd70f142a960c29202a6482ceec3d2dc10b3b40a3043c44bdabaa617e62a",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "7",
           "date": "2026-12-20T10:33:12Z",
@@ -83,11 +93,11 @@
           "NSSpeechRecognitionUsageDescription": "Bluebox listens to the film's soundtrack on this device to line subtitles up with the speech (Sync to the Audio)."
         }
       },
-      "version": "1.4.0",
-      "versionDate": "2026-12-20T10:33:12Z",
-      "versionDescription": "Bluebox Beta 1.4.0 (7) adds IPTV favourites and channel switching, network shares, cloud drives, Easynews, Offcloud, anime discovery, Trip Pack, subtitle rendering and playback improvements. Please check your 1.3.4 playlist and offline subtitles. SFTP requires the server’s Ed25519 SHA256 fingerprint. SIMKL is unavailable in this build.",
-      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.0/Bluebox-Beta-1.4.0.ipa",
-      "size": 45923809
+      "version": "1.4.1",
+      "versionDate": "2026-12-20T11:10:14Z",
+      "versionDescription": "Large IPTV playlists load as you scroll. Live opens channels before the guide finishes loading. If you last used Live, Bluebox starts on Home. The saved IPTV-org global index is turned off once. Re-enable it in Settings → Sources.",
+      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.1/Bluebox-Beta-1.4.1.ipa",
+      "size": 45931155
     }
   ],
   "news": []
