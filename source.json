@@ -2,24 +2,34 @@
   "name": "Bluebox Beta",
   "identifier": "app.bluebox.beta.source",
   "subtitle": "Bluebox Beta test builds",
-  "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox-beta/main/icon.png",
-  "website": "https://github.com/BCYAYAY14/bluebox-beta",
+  "iconURL": "https://raw.githubusercontent.com/aloosely/bluebox-beta/main/icon.png",
+  "website": "https://github.com/aloosely/bluebox-beta",
   "apps": [
     {
       "name": "Bluebox Beta",
       "subtitle": "Live TV, media sources and offline viewing",
       "localizedDescription": "Test Bluebox alongside the regular app with separate data and Keychain storage. Try live channels, network shares, cloud drives, anime discovery and offline Trip Packs.",
       "bundleIdentifier": "app.bluebox.Bluebox.beta",
-      "developerName": "BCYAYAY14",
-      "iconURL": "https://raw.githubusercontent.com/BCYAYAY14/bluebox-beta/main/icon.png",
+      "developerName": "aloosely",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/bluebox-beta/main/icon.png",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "9",
+          "date": "2026-12-25T12:23:56Z",
+          "localizedDescription": "Open .blueboxbackup files directly from Files or choose them in Restore Backup. Preview the contents before restoring. Transfer completed downloads with saved subtitles, or save a video copy to Files.",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.5.0/Bluebox-Beta-1.5.0.ipa",
+          "size": 46046276,
+          "sha256": "3bca719b4fe394799af1a784b97a9579c39ae125093f7628a4f17f132e34ca5e",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.4.1",
           "buildVersion": "8",
           "date": "2026-12-20T11:10:14Z",
           "localizedDescription": "Large IPTV playlists load as you scroll. Live opens channels before the guide finishes loading. If you last used Live, Bluebox starts on Home. The saved IPTV-org global index is turned off once. Re-enable it in Settings → Sources.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.1/Bluebox-Beta-1.4.1.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.4.1/Bluebox-Beta-1.4.1.ipa",
           "size": 45931155,
           "sha256": "1bd4bd70f142a960c29202a6482ceec3d2dc10b3b40a3043c44bdabaa617e62a",
           "minOSVersion": "18.0"
@@ -29,7 +39,7 @@
           "buildVersion": "7",
           "date": "2026-12-20T10:33:12Z",
           "localizedDescription": "Bluebox Beta 1.4.0 (7) adds IPTV favourites and channel switching, network shares, cloud drives, Easynews, Offcloud, anime discovery, Trip Pack, subtitle rendering and playback improvements. Please check your 1.3.4 playlist and offline subtitles. SFTP requires the server’s Ed25519 SHA256 fingerprint. SIMKL is unavailable in this build.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.0/Bluebox-Beta-1.4.0.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.4.0/Bluebox-Beta-1.4.0.ipa",
           "size": 45923809,
           "sha256": "165bd1dd6f1cdd1ab8b01ed61ef9817412b288fcce9316e1c1011ea02f584fc5",
           "minOSVersion": "18.0"
@@ -39,7 +49,7 @@
           "buildVersion": "6",
           "date": "2026-12-19T12:32:30Z",
           "localizedDescription": "Bluebox Beta 1.3.4 (6) includes a compact Live TV guide and guided provider setup, grouped Settings, a revised Downloads queue, fixes for the Stremio directory and imports, and updates to backups, discovery and playback. Includes iPhone, iPad and Apple TV builds. Please test profile changes, importing and Picture in Picture colour.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.4/Bluebox-Beta-1.3.4.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.3.4/Bluebox-Beta-1.3.4.ipa",
           "size": 44041895,
           "sha256": "3971b09a35a6cafd46c9b07a8439cc3f1784aa4050c09aeed6ecf33b8e4a8b4e",
           "minOSVersion": "18.0"
@@ -49,7 +59,7 @@
           "buildVersion": "5",
           "date": "2026-12-16T10:19:43Z",
           "localizedDescription": "Bluebox Beta 1.3.3 (5): All features combined — Live TV & Sports add-ons + Nuvio plugins + Release Calendar (.ics), Random Picker, Letterboxd CSV/RSS, Poster Rating Badges/RPDB, 4-stage Recommendation Engine with on-device weight learner, Custom Home Layout, MDBList & Trakt Custom Lists, Encrypted Backup Snapshots, Stremio Account Import, and Built-in Add-on Directory. Includes iOS and Apple TV (tvOS) IPAs.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.3/Bluebox-Beta-1.3.3.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.3.3/Bluebox-Beta-1.3.3.ipa",
           "size": 43704875,
           "sha256": "75c846e063d2d3e717f5552f5272e52971405084792a99d429964ca5a223df92",
           "minOSVersion": "18.0"
@@ -59,7 +69,7 @@
           "buildVersion": "4",
           "date": "2026-12-15T10:59:33Z",
           "localizedDescription": "Bluebox Beta 1.3.2 (4): Phases 1 & 2 — Visual Release Calendar + .ics export, Surprise Me random picker, Letterboxd CSV/ZIP & Diary RSS, Poster Rating Badges / RPDB, 4-stage Recommendation Engine with on-device weight learner, Custom Home Layout, MDBList & Trakt Custom Lists, Encrypted Backup & Restore Snapshots, Stremio Account Import, and Built-in Add-on Directory.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.2/Bluebox-Beta-1.3.2.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.3.2/Bluebox-Beta-1.3.2.ipa",
           "size": 43382414,
           "sha256": "6d0023b9f4e8d30a1de7c302ba843aacc3de841fdff85ebe205a3700fe61ae97",
           "minOSVersion": "18.0"
@@ -69,7 +79,7 @@
           "buildVersion": "3",
           "date": "2026-12-13T02:09:43Z",
           "localizedDescription": "Bluebox Beta 1.3.1 (3): Live TV & Sports add-on support, 16:9 Live cards, custom HTTP headers (proxyHeaders), and Live player bar with in-player feed switching.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.1/Bluebox-Beta-1.3.1.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.3.1/Bluebox-Beta-1.3.1.ipa",
           "size": 41968647,
           "sha256": "6962ebb95addfabb02c2d4b6f19119528ef877c47363d818e10913c7e7cd3f62",
           "minOSVersion": "18.0"
@@ -79,7 +89,7 @@
           "buildVersion": "2",
           "date": "2026-12-13T01:36:30Z",
           "localizedDescription": "Bluebox Beta 1.3.0 (2): Live TV & Sports add-on support, 16:9 Live cards, custom HTTP headers (proxyHeaders), and Live player bar with in-player feed switching.",
-          "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.3.0/Bluebox-Beta-1.3.0.ipa",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.3.0/Bluebox-Beta-1.3.0.ipa",
           "size": 41970711,
           "sha256": "b8aa3afdd82c71814a533c1e9c6d193ae6689919973664c42895cc6cfcc2a228",
           "minOSVersion": "18.0"
@@ -93,11 +103,11 @@
           "NSSpeechRecognitionUsageDescription": "Bluebox listens to the film's soundtrack on this device to line subtitles up with the speech (Sync to the Audio)."
         }
       },
-      "version": "1.4.1",
-      "versionDate": "2026-12-20T11:10:14Z",
-      "versionDescription": "Large IPTV playlists load as you scroll. Live opens channels before the guide finishes loading. If you last used Live, Bluebox starts on Home. The saved IPTV-org global index is turned off once. Re-enable it in Settings → Sources.",
-      "downloadURL": "https://github.com/BCYAYAY14/bluebox-beta/releases/download/beta-1.4.1/Bluebox-Beta-1.4.1.ipa",
-      "size": 45931155
+      "version": "1.5.0",
+      "versionDate": "2026-12-25T12:23:56Z",
+      "versionDescription": "Open .blueboxbackup files directly from Files or choose them in Restore Backup. Preview the contents before restoring. Transfer completed downloads with saved subtitles, or save a video copy to Files.",
+      "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.5.0/Bluebox-Beta-1.5.0.ipa",
+      "size": 46046276
     }
   ],
   "news": []
