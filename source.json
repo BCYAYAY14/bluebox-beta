@@ -15,6 +15,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "10",
+          "date": "2026-12-25T12:42:16Z",
+          "localizedDescription": "Copy a backup into the Bluebox Beta folder in Files. In Settings → Account & Sync → Restore Backup, tap the filename below the file picker button to preview it without opening the system picker.",
+          "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.5.1/Bluebox-Beta-1.5.1.ipa",
+          "size": 46064862,
+          "sha256": "55f969c51d8aead11aa9c4f66f2e0dbdadc5f88dd4c7244c9023bb4de229aa0a",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "9",
           "date": "2026-12-25T12:23:56Z",
@@ -103,11 +113,11 @@
           "NSSpeechRecognitionUsageDescription": "Bluebox listens to the film's soundtrack on this device to line subtitles up with the speech (Sync to the Audio)."
         }
       },
-      "version": "1.5.0",
-      "versionDate": "2026-12-25T12:23:56Z",
-      "versionDescription": "Open .blueboxbackup files directly from Files or choose them in Restore Backup. Preview the contents before restoring. Transfer completed downloads with saved subtitles, or save a video copy to Files.",
-      "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.5.0/Bluebox-Beta-1.5.0.ipa",
-      "size": 46046276
+      "version": "1.5.1",
+      "versionDate": "2026-12-25T12:42:16Z",
+      "versionDescription": "Copy a backup into the Bluebox Beta folder in Files. In Settings → Account & Sync → Restore Backup, tap the filename below the file picker button to preview it without opening the system picker.",
+      "downloadURL": "https://github.com/aloosely/bluebox-beta/releases/download/beta-1.5.1/Bluebox-Beta-1.5.1.ipa",
+      "size": 46064862
     }
   ],
   "news": []
